@@ -1,0 +1,14 @@
+{
+  "URL": "http://test.idbattleplat.com:9000/admincenter-api/autoTier/addAutoTier",
+  "Method": "POST",
+  "Headers": {
+    "User-Agent": "python-requests/2.32.3",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json",
+    "trace-id": "00eb594f-b475-41",
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbjMzMyIsImlwIjoiMTAzLjQ3LjEwMC4yMyIsImNyZWF0ZWRUaW1lIjoxNzUyODM4OTA1NTI3LCJ1c2VySWQiOjExMSwiY2hhbm5lbF9pZCI6MiwiY2hhbm5lbF9hZG1pbl9mbGFnIjp0cnVlLCJvZmZpY2lhbF9jaGFubmVsX2ZsYWciOnRydWUsImV4cCI6MTc1MjkyNTMwNX0.mvwzxmBkDtjb5Y34I514zTMwcYZH9KqGi1yIGfUK824",
+    "Content-Length": "106"
+  }
+}

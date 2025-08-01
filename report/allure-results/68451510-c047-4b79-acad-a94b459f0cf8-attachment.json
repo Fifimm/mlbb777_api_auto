@@ -1,0 +1,12 @@
+{
+  "URL": "http://test.idbattleplat.com:9000/admincenter-api/login",
+  "Method": "POST",
+  "Headers": {
+    "User-Agent": "python-requests/2.32.3",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "Content-Length": "67",
+    "Content-Type": "application/json"
+  }
+}

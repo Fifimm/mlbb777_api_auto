@@ -1,0 +1,15 @@
+{
+  "Status Code": 200,
+  "Response Time (s)": 0.158944,
+  "Response Size (bytes)": 652,
+  "Headers": {
+    "Connection": "close",
+    "Transfer-Encoding": "chunked",
+    "Cache-Control": "no-cache",
+    "Content-Type": "application/json;charset=utf-8",
+    "Date": "Fri, 18 Jul 2025 11:41:45 GMT",
+    "Vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "X-Content-Type-Options": "nosniff",
+    "X-Xss-Protection": "0"
+  }
+}

@@ -1,0 +1,2 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Tue May 20 17:44:52 CST 2025","Tue May 20 17:44:53 CST 2025","850","testcase.login","test_login","TestLogin","","","登录成功 - 正确用户名和密码","验证登录功能：使用正确的用户名和密码进行登录"
