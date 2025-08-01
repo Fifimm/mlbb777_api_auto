@@ -1,0 +1,4 @@
+[32mINFO    [0m root:request_util.py:62 [Request] POST http://staging.idbattleplat.com:9000/admincenter-api/login
+[32mINFO    [0m root:test_login.py:49 登录接口响应内容: {'code': 0, 'data': {'accessToken': 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbjMzMyIsImlwIjoiMTM3LjIyMC40MC4xODkiLCJjcmVhdGVkVGltZSI6MTc0NzczNDI5MzM2MiwidXNlcklkIjoxMzEsImNoYW5uZWxfaWQiOjIsImNoYW5uZWxfYWRtaW5fZmxhZyI6dHJ1ZSwib2ZmaWNpYWxfY2hhbm5lbF9mbGFnIjp0cnVlLCJleHAiOjE3NDc4MjA2OTN9.0FDIrLkV4Gh2F0NOembBtQ0inZtxSgzV2o2B7-7Wh-4', 'expireTime': 86400000, 'refreshToken': 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbjMzMyIsImlwIjoiMTM3LjIyMC40MC4xODkiLCJjcmVhdGVkVGltZSI6MTc0NzczNDI5MzM2MiwidXNlcklkIjoxMzEsImNoYW5uZWxfaWQiOjIsImNoYW5uZWxfYWRtaW5fZmxhZyI6dHJ1ZSwib2ZmaWNpYWxfY2hhbm5lbF9mbGFnIjp0cnVlLCJleHAiOjE3NDc3NDE0OTN9.3k69owxKeAjrhLla_fHmO6ASPc62OWv5b18kZCXoeKg'}}
+[32mINFO    [0m root:assert_util.py:31 断言状态码：实际=200，期望=200
+[32mINFO    [0m root:assert_util.py:52 断言字段[code]：实际=0，期望=0

@@ -1,0 +1,1 @@
+[{"uid":"88c4430cfa37ae58","name":"登录成功 - 正确用户名和密码","time":{"start":1752838905310,"stop":1752838905474,"duration":164},"status":"passed","severity":"blocker"},{"uid":"9b45672f9457176f","name":"创建自动会员层级成功","time":{"start":1752838905634,"stop":1752838905703,"duration":69},"status":"failed","severity":"blocker"}]

@@ -1,0 +1,33 @@
+INFO     root:db_connection_utils.py:32 ✅ 数据库连接成功
+INFO     root:db_connection_utils.py:32 ✅ 数据库连接成功
+INFO     root:db_connection_utils.py:53 执行 SQL：SELECT COUNT(*) FROM user WHERE register_time LIKE '2025-07-29%' ;
+
+INFO     root:db_connection_utils.py:53 执行 SQL：SELECT COUNT(DISTINCT user_id) FROM recharge_order WHERE order_status='complete' AND first_recharge=1 AND update_time LIKE '2025-07-29%' ;
+
+INFO     root:db_connection_utils.py:53 执行 SQL：SELECT COUNT(DISTINCT user_id) FROM user_proxy_account WHERE agent_activation_time LIKE '2025-07-29%' ;
+
+INFO     root:db_connection_utils.py:53 执行 SQL：SELECT COUNT(*) FROM user WHERE 1=1 ;
+
+INFO     root:db_connection_utils.py:53 执行 SQL：SELECT COUNT(*) FROM user_cash_account WHERE first_recharge_amount != 0 ;
+
+INFO     root:db_connection_utils.py:53 执行 SQL：SELECT a.c1+b.c2 FROM (SELECT COUNT(user_id) c1 FROM user_proxy_account
+  WHERE agent_activation_time < '2025-07-29' )a,(SELECT COUNT(user_id) c2 FROM user_proxy_account
+  WHERE agent_activation_time LIKE '2025-07-29%' )b
+
+INFO     root:db_connection_utils.py:53 执行 SQL：SELECT SUM(order_amount) FROM recharge_order WHERE order_status='complete' AND update_time LIKE '2025-07-29%' ;
+
+INFO     root:db_connection_utils.py:53 执行 SQL：SELECT COUNT(DISTINCT user_id) FROM recharge_order WHERE order_status='complete' AND update_time LIKE '2025-07-29%' ;
+
+INFO     root:db_connection_utils.py:53 执行 SQL：SELECT SUM(withdraw_funds_amount) FROM withdraw_order WHERE order_status='COMPLETED' AND update_time LIKE '2025-07-29%' ;
+
+INFO     root:db_connection_utils.py:53 执行 SQL：SELECT COUNT(DISTINCT user_id) FROM withdraw_order WHERE order_status='COMPLETED' AND update_time LIKE '2025-07-29%' ;
+
+INFO     root:db_connection_utils.py:53 执行 SQL：SELECT SUM(ringmaster_pay_challenge_amount)+SUM(challenge_amount) AS total_amount FROM bounty_order WHERE victorious_party IN('RINGMASTER','CHALLENGER') AND order_status IN('CLOSED','COMPLETED','CANCELLED','REJECTED') AND update_time LIKE '2025-07-29%' ;
+
+INFO     root:db_connection_utils.py:53 执行 SQL：SELECT COUNT(*) FROM bounty_order WHERE order_status IN('CLOSED','COMPLETED','CANCELLED','REJECTED') AND update_time LIKE '2025-07-29%';
+
+INFO     root:db_connection_utils.py:53 执行 SQL：SELECT COUNT(DISTINCT id) FROM ( SELECT ringmaster_id AS id FROM bounty_order WHERE ringmaster_pay_challenge_amount!=0 AND order_status IN('CLOSED','COMPLETED','CANCELLED','REJECTED') and update_time LIKE '2025-07-29%' UNION ALL SELECT challenger_id AS id FROM bounty_order WHERE challenge_amount!=0 AND order_status IN('CLOSED','COMPLETED','CANCELLED','REJECTED') and update_time LIKE '2025-07-29%')b;
+
+INFO     root:db_connection_utils.py:53 执行 SQL：SELECT SUM(pending_settlement_amount) FROM user_proxy_account WHERE 1=1 ;
+
+INFO     root:db_connection_utils.py:53 执行 SQL：SELECT SUM(withdrawal_amount) FROM user_proxy_account WHERE 1=1 ;

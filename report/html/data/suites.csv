@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"验证登录功能：使用正确的用户名和密码进行登录","164","登录成功 - 正确用户名和密码","testcase.login_modules","Fri Jul 18 19:41:45 CST 2025","passed","Fri Jul 18 19:41:45 CST 2025","TestLogin","test_login","",""
+"验证自动会员层级功能：新增和查询接口的业务流程","69","创建自动会员层级成功","testcase.member_modules","Fri Jul 18 19:41:45 CST 2025","failed","Fri Jul 18 19:41:45 CST 2025","TestMembershipLevel","test_membership_level","",""

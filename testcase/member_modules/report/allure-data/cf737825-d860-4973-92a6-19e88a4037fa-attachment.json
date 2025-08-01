@@ -1,0 +1,14 @@
+{
+  "URL": "http://test.idbattleplat.com:9000/admincenter-api/autoTier/searchAutoTierPage",
+  "Method": "POST",
+  "Headers": {
+    "User-Agent": "python-requests/2.32.3",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json",
+    "trace-id": "383cf000-1b59-48",
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbjU1NSIsImlwIjoiMTAzLjQ3LjEwMC4yMyIsImNyZWF0ZWRUaW1lIjoxNzUzMjU2NzUwNjY4LCJ1c2VySWQiOjQzLCJjaGFubmVsX2lkIjoyLCJjaGFubmVsX2FkbWluX2ZsYWciOnRydWUsIm9mZmljaWFsX2NoYW5uZWxfZmxhZyI6dHJ1ZSwiZXhwIjoxNzUzMzQzMTUwfQ.DlZzlsmyUa0T-VIl7Rz3d20hvw5MYAe5_rxut9oD2ys",
+    "Content-Length": "31"
+  }
+}

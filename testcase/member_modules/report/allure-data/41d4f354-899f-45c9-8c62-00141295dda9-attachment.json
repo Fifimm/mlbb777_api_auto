@@ -1,0 +1,101 @@
+{
+  "code": 0,
+  "message": null,
+  "data": {
+    "currentPage": 1,
+    "pageSize": 100,
+    "total": "9",
+    "records": [
+      {
+        "id": "1",
+        "tierName": "默认层级",
+        "tierDesc": "默认层级",
+        "tierRechargeAmounts": 0.0,
+        "tierUserNum": 2852,
+        "defaultFlag": true,
+        "updateBy": "admin333",
+        "updateTime": "2025-06-14 09:19:17"
+      },
+      {
+        "id": "5",
+        "tierName": "十级玩家",
+        "tierDesc": "十级玩家",
+        "tierRechargeAmounts": 10.0,
+        "tierUserNum": 65,
+        "defaultFlag": false,
+        "updateBy": "admin333",
+        "updateTime": "2025-06-07 09:04:55"
+      },
+      {
+        "id": "6",
+        "tierName": "百级玩家",
+        "tierDesc": "百级玩家",
+        "tierRechargeAmounts": 100.0,
+        "tierUserNum": 24,
+        "defaultFlag": false,
+        "updateBy": "admin333",
+        "updateTime": "2025-06-07 09:05:22"
+      },
+      {
+        "id": "7",
+        "tierName": "千级玩家",
+        "tierDesc": "千级玩家",
+        "tierRechargeAmounts": 1000.0,
+        "tierUserNum": 135,
+        "defaultFlag": false,
+        "updateBy": "admin333",
+        "updateTime": "2025-06-07 09:07:40"
+      },
+      {
+        "id": "29",
+        "tierName": "万级玩家",
+        "tierDesc": "万级玩家",
+        "tierRechargeAmounts": 10000.0,
+        "tierUserNum": 154,
+        "defaultFlag": false,
+        "updateBy": "admin333",
+        "updateTime": "2025-06-09 17:06:19"
+      },
+      {
+        "id": "26",
+        "tierName": "十万级玩家",
+        "tierDesc": "十万级玩家",
+        "tierRechargeAmounts": 100000.0,
+        "tierUserNum": 995,
+        "defaultFlag": false,
+        "updateBy": "admin",
+        "updateTime": "2025-06-08 22:33:41"
+      },
+      {
+        "id": "10",
+        "tierName": "百万级玩家",
+        "tierDesc": "百万级玩家",
+        "tierRechargeAmounts": 1000000.0,
+        "tierUserNum": 410,
+        "defaultFlag": false,
+        "updateBy": "admin333",
+        "updateTime": "2025-06-07 09:09:24"
+      },
+      {
+        "id": "28",
+        "tierName": "千万级玩家",
+        "tierDesc": "层级描述",
+        "tierRechargeAmounts": 10000000.0,
+        "tierUserNum": 64,
+        "defaultFlag": false,
+        "updateBy": "admin333",
+        "updateTime": "2025-06-09 16:28:50"
+      },
+      {
+        "id": "12",
+        "tierName": "亿万级玩家",
+        "tierDesc": "亿万玩家",
+        "tierRechargeAmounts": 100000000.0,
+        "tierUserNum": 4,
+        "defaultFlag": false,
+        "updateBy": "admin333",
+        "updateTime": "2025-06-07 09:11:21"
+      }
+    ]
+  }
+}

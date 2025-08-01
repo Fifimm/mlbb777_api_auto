@@ -1,0 +1,4 @@
+[32mINFO    [0m root:assert_util.py:31 断言状态码：实际=200，期望=200
+[32mINFO    [0m root:assert_util.py:52 断言字段[code]：实际=8888，期望=0
+[32mINFO    [0m root:assert_util.py:31 断言状态码：实际=200，期望=200
+[32mINFO    [0m root:assert_util.py:52 断言字段[code]：实际=8888，期望=0

@@ -1,0 +1,80 @@
+
+newMember: >
+  SELECT COUNT(*) FROM user
+  WHERE register_time LIKE '{date}%' {channel_filter};
+
+firstRechargePeople: >
+  SELECT COUNT(DISTINCT user_id) FROM recharge_order
+  WHERE order_status='complete' AND first_recharge=1 AND update_time LIKE '{date}%' {channel_filter};
+
+newAgent: >
+  SELECT COUNT(DISTINCT user_id) FROM user_proxy_account
+  WHERE agent_activation_time LIKE '{date}%' {channel_filter};
+
+memberTotal: >
+  SELECT COUNT(*) FROM user
+  WHERE 1=1 {channel_filter};
+#  SELECT COUNT(DISTINCT user_id) FROM user_info WHERE 1=1 {channel_filter};
+
+firstRechargeTotal: >
+  SELECT COUNT(*) FROM user_cash_account WHERE first_recharge_amount != 0 {channel_filter};
+#  SELECT COUNT(DISTINCT user_id) FROM recharge_order
+#  WHERE order_status='complete' AND first_recharge=1 {channel_filter};
+agentTotal: >
+  SELECT a.c1+b.c2 FROM (SELECT COUNT(user_id) c1 FROM user_proxy_account
+    WHERE agent_activation_time < '{date}' {channel_filter})a,(SELECT COUNT(user_id) c2 FROM user_proxy_account
+    WHERE agent_activation_time LIKE '{date}%' {channel_filter})b
+#  SELECT COUNT(DISTINCT ancestor_user_id) FROM user_relations
+#  WHERE distance = 1;
+
+rechargeAmount: >
+  SELECT SUM(order_amount) FROM recharge_order
+  WHERE order_status='complete' AND update_time LIKE '{date}%' {channel_filter};
+
+rechargePeople: >
+  SELECT COUNT(DISTINCT user_id) FROM recharge_order
+  WHERE order_status='complete' AND update_time LIKE '{date}%' {channel_filter};
+
+rechargeCount: >
+  SELECT COUNT(*) FROM recharge_order
+  WHERE order_status='complete' AND update_time LIKE '{date}%' {channel_filter};
+
+withdrawAmount: >
+  SELECT SUM(withdraw_funds_amount) FROM withdraw_order
+  WHERE order_status='COMPLETED' AND update_time LIKE '{date}%' {channel_filter};
+
+withdrawPeople: >
+  SELECT COUNT(DISTINCT user_id) FROM withdraw_order
+  WHERE order_status='COMPLETED' AND update_time LIKE '{date}%' {channel_filter};
+
+bountyGameTotalInvestment: >
+  SELECT SUM(ringmaster_pay_challenge_amount)+SUM(challenge_amount) AS total_amount FROM bounty_order
+  WHERE victorious_party IN('RINGMASTER','CHALLENGER') AND order_status IN('CLOSED','COMPLETED','CANCELLED','REJECTED')
+  AND update_time LIKE '{date}%' ;
+
+bountyGameBetCount: >
+  SELECT COUNT(*) FROM bounty_order
+  WHERE order_status IN('CLOSED','COMPLETED','CANCELLED','REJECTED') AND update_time LIKE '{date}%';
+
+bountyGameBetPeople: >
+  SELECT COUNT(DISTINCT id) FROM (
+  SELECT ringmaster_id AS id FROM bounty_order
+  WHERE ringmaster_pay_challenge_amount!=0 AND order_status IN('CLOSED','COMPLETED','CANCELLED','REJECTED') and update_time LIKE '{date}%'
+  UNION ALL SELECT challenger_id AS id FROM bounty_order
+  WHERE challenge_amount!=0 AND order_status IN('CLOSED','COMPLETED','CANCELLED','REJECTED') and update_time LIKE '{date}%')b;
+
+commissionToday: >
+  SELECT SUM(pending_settlement_amount) FROM user_proxy_account
+  WHERE 1=1 {channel_filter};
+
+commissionExtractableToday: >
+  SELECT SUM(withdrawal_amount) FROM user_proxy_account
+  WHERE 1=1 {channel_filter};
+
+totalMemberBalance: >
+  SELECT SUM(deposit_amount)+SUM(withdrawal_amount)-SUM(freeze_deposit_amount)-SUM(freeze_withdrawal_amount) 
+  FROM user_cash_account WHERE 1=1 {channel_filter};
+
+totalGBBalance: >
+  SELECT SUM(global_currency_num) FROM user_global_currency_account WHERE 1=1 {channel_filter};
+
